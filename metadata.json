@@ -1,0 +1,6 @@
+{
+  "name": "VYBE",
+  "description": "Be Real. Be Heard. Be You. A modern, safe, and highly expressive social platform built for Gen Z.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
